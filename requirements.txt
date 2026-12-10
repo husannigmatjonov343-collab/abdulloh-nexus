@@ -1,0 +1,12 @@
+# ABDULLOH NEXUS — ishlab chiqarish bog'liqliklari (Python 3.12+)
+aiogram>=3.13,<4
+aiohttp>=3.9,<4
+SQLAlchemy[asyncio]>=2.0.30,<2.1
+asyncpg>=0.29,<1
+aiosqlite>=0.20,<1
+alembic>=1.13,<2
+redis>=5.0,<6
+pydantic>=2.7,<3
+pydantic-settings>=2.3,<3
+qrcode[pil]>=7.4,<9
+tzdata>=2024.1
