@@ -349,4 +349,5 @@ Kod darajasidagi himoyalar:
 
 Muallif: **Abdulloh** · ABDULLOH NEXUS 🌌
 #   A t x a m o v _ A b d u l l o h  
+ #   A t x a m o v v _ A b d u l l o h  
  
