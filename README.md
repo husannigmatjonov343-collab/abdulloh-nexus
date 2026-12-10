@@ -10,6 +10,8 @@ virtual iqtisod, reyting, foydali vositalar va to'liq admin panel jamlangan Tele
 > ⚠️ Bot tayyor holatda keladi, lekin uni **sizning serveringizga** joylash kerak — quyidagi
 > "VPS'ga joylash" bo'limidagi qadamlarni bajaring. Bot tokeni va server ma'lumotlari faqat sizda bo'ladi.
 
+> ▲ **Vercel'ga joylash** (webhook, Neon + Upstash) — alohida qo'llanma: **[VERCEL.md](VERCEL.md)**.
+
 ---
 
 ## 📦 Imkoniyatlar
